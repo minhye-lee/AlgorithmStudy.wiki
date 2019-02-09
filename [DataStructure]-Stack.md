@@ -46,4 +46,7 @@
 | top         	|             	|
 | pop         	|             	|
 
-## 제출
+## 제출 코드 & 풀이
+* 풀이
+* 제출 코드
+    * [Python](https://github.com/minhye-lee/algorithm/blob/master/algorithm_basic/data_structure/stack.py)
