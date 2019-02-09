@@ -3,7 +3,7 @@ Welcome to the algorithm wiki!
 # Algorithm Basic
 ## Data Structure
 1. [Stack](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Stack)
-1. 괄호
+2. [Bracket](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Bracket)
 1. 쇠막대기
 1. 에디터
 1. 큐
