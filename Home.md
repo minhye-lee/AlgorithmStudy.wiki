@@ -4,7 +4,7 @@ Welcome to the algorithm wiki!
 ## Data Structure
 1. [Stack](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Stack)
 2. [Bracket](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Bracket)
-1. 쇠막대기
+3. [Iron Rod](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Iron-Rod)
 1. 에디터
 1. 큐
 1. 조세퍼스 문제
