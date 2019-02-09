@@ -1,0 +1,18 @@
+Welcome to the algorithm wiki!
+
+# Algorithm Basic
+## Data Structure
+1. Stack
+1. 괄호
+1. 쇠막대기
+1. 에디터
+1. 큐
+1. 조세퍼스 문제
+1. 덱
+1. 알파벳 개수
+1. 알파벳 찾기
+1. 문자열 분석
+1. 단어 길이 재기
+1. ROT13
+1. 네 수
+1. 접미사 배열
