@@ -1,3 +1,4 @@
+* Reference : Question [1406](https://www.acmicpc.net/problem/1406)
 ## 문제
 * 한 줄로 된 간단한 에디터를 구현하려고 한다. 이 편집기는 영어 소문자만을 기록할 수 있는 편집기로, 최대 600,000글자까지 입력할 수 있다.
 
@@ -59,6 +60,15 @@
 | D           	|             	|
 | P z         	|             	|
 
-## 제출 코드 & 풀이
+## 제출 코드 & 풀이 & 이슈
 * 풀이
+    * 두 개의 스택을 구성하였다. 커서를 기준으로 왼쪽 요소들을 담는 스택(left_stack) , 커서를 기준으로 오른쪽 요소들을 담는 스택(right_stack).
+    * 명령 L : 만약, left_stack이 비어 있지 않다면 left_stack을 pop 하고 right_stack 에 append 한다.
+    * 명령 D : 만약, right_stack이 비어 있지 않다면 right_stack을 pop 하고 left_stack에 append 한다.
+    * 명령 B : 만약, left_stack이 비어 있지 않다면 left_stack을 pop 한다
+    * 명령 P $ : left_stack에 $를 append 한다.
+    * 출력 : left_stack과 right_stack을 더한다. 이때 right_stack을 reverse 해줘야 한다. (거꾸로 들어 있기 때문)
+* 이슈
+    * python으로 하다 보니까 속도가 많이 느려 시간초과 에러가 많이 났다. 이를 해결하기 위해 **input()** 으로 사용자 입력을 받던 것을 **sys.stdin** 모듈을 임포트 해서 입력 받았다.
 * 제출 코드
+    * [Python](https://github.com/minhye-lee/algorithm/blob/master/algorithm_basic/data_structure/editor.py)
