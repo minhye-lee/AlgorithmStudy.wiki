@@ -6,7 +6,7 @@ Welcome to the algorithm wiki!
 2. [Bracket](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Bracket)
 3. [Iron Rod](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Iron-Rod)
 4. [Editor](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Editor)
-1. [Queue](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Queue)
+5. [Queue](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Queue)
 1. 조세퍼스 문제
 1. 덱
 1. 알파벳 개수
