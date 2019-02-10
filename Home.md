@@ -5,7 +5,7 @@ Welcome to the algorithm wiki!
 1. [Stack](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Stack)
 2. [Bracket](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Bracket)
 3. [Iron Rod](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Iron-Rod)
-1. 에디터
+4. [Editor](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Editor)
 1. 큐
 1. 조세퍼스 문제
 1. 덱
