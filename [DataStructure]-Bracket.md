@@ -29,4 +29,4 @@
     * 또한 반복문을 모두 수행하면 '('와 ')'의 갯수가 일치하는지 체크한다.
 * 제출 코드
     * [Python](https://github.com/minhye-lee/algorithm/blob/master/algorithm_basic/data_structure/bracket.py)
-
+    * [C++](https://github.com/minhye-lee/algorithm/blob/master/algorithm_basic/data_structure/bracket.cpp)
