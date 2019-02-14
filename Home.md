@@ -7,8 +7,8 @@ Welcome to the algorithm wiki!
 3. [Iron Rod](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Iron-Rod)
 4. [Editor](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Editor)
 5. [Queue](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Queue)
-1. [Josephus Problem](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Josephus-Problem)
-1. 덱
+6. [Josephus Problem](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Josephus-Problem)
+7. [Deque](https://github.com/minhye-lee/algorithm/wiki/%5BDataStrucure%5D-Deque)
 1. 알파벳 개수
 1. 알파벳 찾기
 1. 문자열 분석
