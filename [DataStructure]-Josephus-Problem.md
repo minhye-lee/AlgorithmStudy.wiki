@@ -18,4 +18,8 @@
 
 ## 제출 코드 & 풀이
 * 풀이
+    * Queue 자료구조 사용
+    * queue를 선언하여서 안에 1~n 까지의 데이터를 push 한다.
+    * n번 만큼 반복문을 수행하면서, 적절한 로직을 따라 queue 안의 데이터를 삭제한다.
 * 제출 코드
+    * [C++](https://github.com/minhye-lee/algorithm/blob/master/algorithm_basic/data_structure/josephus_problem/josephus_problem.cpp)
