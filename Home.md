@@ -9,7 +9,7 @@ Welcome to the algorithm wiki!
 5. [Queue](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Queue)
 6. [Josephus Problem](https://github.com/minhye-lee/algorithm/wiki/%5BDataStructure%5D-Josephus-Problem)
 7. [Deque](https://github.com/minhye-lee/algorithm/wiki/%5BDataStrucure%5D-Deque)
-8. [Number Of Alphabet]()
+8. [Number Of Alphabet](https://github.com/minhye-lee/AlgorithmStudy/wiki/%5BDataStructure%5D-Number-Of-Alphabet)
 9. [Find The Alphabet]()
 1. 문자열 분석
 1. 단어 길이 재기
