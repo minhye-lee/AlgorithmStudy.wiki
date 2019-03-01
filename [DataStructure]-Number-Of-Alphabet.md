@@ -1,1 +1,1 @@
-f
+[C++](https://github.com/minhye-lee/AlgorithmStudy/blob/master/algorithm_basic/data_structure/number_of_alphabet/number_of_alphabet.cpp)
