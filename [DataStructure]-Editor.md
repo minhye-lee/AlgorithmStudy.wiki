@@ -62,13 +62,14 @@
 
 ## 제출 코드 & 풀이 & 이슈
 * 풀이
-    * 두 개의 스택을 구성하였다. 커서를 기준으로 왼쪽 요소들을 담는 스택(left_stack) , 커서를 기준으로 오른쪽 요소들을 담는 스택(right_stack).
-    * 처음 시작시에는 left_stack 에 시작 문장을 담는다. (시작 커서가 문장 맨 마지막이기 때문.)
-    * 명령 L : 만약, left_stack이 비어 있지 않다면 left_stack을 pop 하고 right_stack 에 append 한다.
-    * 명령 D : 만약, right_stack이 비어 있지 않다면 right_stack을 pop 하고 left_stack에 append 한다.
-    * 명령 B : 만약, left_stack이 비어 있지 않다면 left_stack을 pop 한다
-    * 명령 P $ : left_stack에 $를 append 한다.
-    * 출력 : left_stack과 right_stack을 더한다. 이때 right_stack을 reverse 해줘야 한다. (거꾸로 들어 있기 때문)
+    * C++ & Python 
+        * 두 개의 스택을 구성하였다.(C++은 스택 라이브러리 사용, Python은 일반 리스트 사용) 커서를 기준으로 왼쪽 요소들을 담는 스택(left_stack) , 커서를 기준으로 오른쪽 요소들을 담는 스택(right_stack).
+        * 처음 시작시에는 left_stack 에 시작 문장을 담는다. (시작 커서가 문장 맨 마지막이기 때문.)
+        * 명령 L : 만약, left_stack이 비어 있지 않다면 left_stack을 pop 하고 right_stack 에 append 한다.
+        * 명령 D : 만약, right_stack이 비어 있지 않다면 right_stack을 pop 하고 left_stack에 append 한다.
+        * 명령 B : 만약, left_stack이 비어 있지 않다면 left_stack을 pop 한다
+        * 명령 P $ : left_stack에 $를 append 한다.
+        * 출력 : left_stack과 right_stack을 더한다. 이때 right_stack을 reverse 해줘야 한다. (거꾸로 들어 있기 때문)
 * 이슈
     * python 언어 특성상 속도가 많이 느려 시간초과 에러가 많이 났다. 이를 해결하기 위해 **input()** 으로 사용자 입력을 받던 것을 **sys.stdin** 모듈을 임포트 해서 입력 받았다.
 * 제출 코드
