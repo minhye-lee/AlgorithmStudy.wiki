@@ -21,4 +21,4 @@
         * 단어 길이 만큼 반복문을 수행한다.
         * **해당 알파벳 - 'a'**(아스키코드로 변환됨) 만큼을 구해 해당 인덱스 자리에 +1 한다.
 * 제출 코드
-    *[C++](https://github.com/minhye-lee/AlgorithmStudy/blob/master/algorithm_basic/data_structure/number_of_alphabet/number_of_alphabet.cpp)
+    * [C++](https://github.com/minhye-lee/AlgorithmStudy/blob/master/algorithm_basic/data_structure/number_of_alphabet/number_of_alphabet.cpp)
