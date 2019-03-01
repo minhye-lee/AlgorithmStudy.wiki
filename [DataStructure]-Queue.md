@@ -40,4 +40,4 @@
 * 풀이
     * queue 클래스 구현
 * 제출 코드
-    * [Python](https://github.com/minhye-lee/algorithm/blob/master/algorithm_basic/data_structure/queue.py)
+    * [Python](https://github.com/minhye-lee/AlgorithmStudy/blob/master/algorithm_basic/data_structure/queue/queue.py)
