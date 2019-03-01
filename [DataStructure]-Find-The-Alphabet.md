@@ -1,1 +1,27 @@
-[C++](https://github.com/minhye-lee/AlgorithmStudy/blob/master/algorithm_basic/data_structure/find_the_alphabet/find_the_alphabet.cpp)
+* Reference : Question [10809](https://www.acmicpc.net/problem/10809) 
+
+## 문제
+* 알파벳 소문자로만 이루어진 단어 S가 주어진다. 각각의 알파벳에 대해서, 단어에 포함되어 있는 경우에는 처음 등장하는 위치를, 포함되어 있지 않은 경우에는 -1을 출력하는 프로그램을 작성하시오.
+## 입력
+* 첫째 줄에 단어 S가 주어진다. 단어의 길이는 100을 넘지 않으며, 알파벳 소문자로만 이루어져 있다.
+
+## 출력
+* 각각의 알파벳에 대해서, a가 처음 등장하는 위치, b가 처음 등장하는 위치, ... z가 처음 등장하는 위치를 공백으로 구분해서 출력한다.
+* 만약, 어떤 알파벳이 단어에 포함되어 있지 않다면 -1을 출력한다. 단어의 첫 번째 글자는 0번째 위치이고, 두 번째 글자는 1번째 위치이다.
+
+
+
+| 예제 입력 1           	| 예제 출력 1 	|
+|-----------------------|-------------	|
+| baekjoon            	|   1 0 -1 -1 2 -1 -1 -1 -1 4 3 -1 -1 7 5 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+	|
+
+
+## 제출 코드 & 풀이
+* 풀이
+    * C++
+        * 길이가 26(알파벳 개수)인 배열을 선언하고 모든 요소를 -1로 초기화 한다.
+        * 입력 받은 단어의 길이 만큼 반복문을 수행한다.
+        * **해당 알파벳 - 'a'**(아스키코드로 변환됨) 만큼을 구해 해당 인덱스 자리에 현재 반복문 인덱스(단어 위치)를 대입 한다. 
+* 제출 코드
+    * [C++](https://github.com/minhye-lee/AlgorithmStudy/blob/master/algorithm_basic/data_structure/find_the_alphabet/find_the_alphabet.cpp)
