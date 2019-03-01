@@ -11,8 +11,8 @@ Welcome to the algorithm wiki!
 7. [Deque](https://github.com/minhye-lee/algorithm/wiki/%5BDataStrucure%5D-Deque)
 8. [Number Of Alphabet](https://github.com/minhye-lee/AlgorithmStudy/wiki/%5BDataStructure%5D-Number-Of-Alphabet)
 9. [Find The Alphabet](https://github.com/minhye-lee/AlgorithmStudy/wiki/%5BDataStructure%5D-Find-The-Alphabet)
-1. [String Analysis]()
-1. 단어 길이 재기
+1. [String Analysis](https://github.com/minhye-lee/AlgorithmStudy/wiki/%5BDataStructure%5D-String-Analysis)
+1. [Word Length](https://github.com/minhye-lee/AlgorithmStudy/wiki/%5BDataStructure%5D-Word-Length)
 1. ROT13
 1. 네 수
 1. 접미사 배열
