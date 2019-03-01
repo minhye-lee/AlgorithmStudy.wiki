@@ -37,10 +37,12 @@
 
 ## 제출 코드 & 풀이
 * 풀이
-    * '('가 나오면 스택에 +1 한다
-    * ')'가 나오면 스택에 -1 한다
-        * 이때, ')' 바로 직전에 '(' 가 있다면 이는 레이저라는 뜻이므로 cnt에 현재까지의 스택 사이즈를 더한다
-        * 만약 , ')' 바로 직전에 '(' 가 없다면 하나의 막대기가 끝난다는 의미이므로 cnt에 +1 시킨다.
+    * C++ & Python
+        * 스택을 사용하여 문제를 해결하였다. (C++은 스택 라이브러리 사용, Python은 변수 사용)
+        * '('가 나오면 스택에 +1 한다.
+        * ')'가 나오면 스택에 -1 한다.
+            * 이때, ')' 바로 직전에 '(' 가 있다면 이는 레이저라는 뜻이므로 cnt에 현재까지의 스택 사이즈를 더한다.
+            * 만약 , ')' 바로 직전에 '(' 가 없다면 하나의 막대기가 끝난다는 의미이므로 cnt에 +1 시킨다.
 * 제출 코드
-    * [Python](https://github.com/minhye-lee/algorithm/blob/master/algorithm_basic/data_structure/iron_rod.py)
-    * [C++](https://github.com/minhye-lee/algorithm/blob/master/algorithm_basic/data_structure/iron_rod.cpp)
+    * [Python](https://github.com/minhye-lee/AlgorithmStudy/blob/master/algorithm_basic/data_structure/iron_rod/iron_rod.py)
+    * [C++](https://github.com/minhye-lee/AlgorithmStudy/blob/master/algorithm_basic/data_structure/iron_rod/iron_rod.cpp)
