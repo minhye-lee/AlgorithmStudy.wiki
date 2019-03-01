@@ -23,10 +23,15 @@
 
 ## 제출 코드 & 풀이
 * 풀이
-    * 받은 괄호들을 리스트화 시켜 괄호 하나를 하나의 element로 만든다.
-    * 괄호들의 갯수 만큼 반복문을 수행하며 '('와 ')'의 개수를 카운트한다.
-    * 이때 항상 '(' 는 ')'보다 많거나 같은 값을 유지해야 한다.
-    * 또한 반복문을 모두 수행하면 '('와 ')'의 갯수가 일치하는지 체크한다.
+    * Python
+        * 받은 괄호들을 리스트화 시켜 괄호 하나를 하나의 element로 만든다.
+        * 괄호들의 갯수 만큼 반복문을 수행하며 '('와 ')'의 개수를 카운트한다.
+        * 이때 항상 '(' 는 ')'보다 많거나 같은 값을 유지해야 한다.
+        * 또한 반복문을 모두 수행하면 '('와 ')'의 갯수가 일치하는지 체크한다.
+    * C++
+        * 스택 라이브러리를 사용하였다.
+        * '(' 는 스택에 push 시키고, ')'는 pop 시킨다.
+        * 만약, 스택에 요소가 남아있거나, 혹은 빈 스택에 pop을 하면 잘못된 괄호이다.
 * 제출 코드
-    * [Python](https://github.com/minhye-lee/algorithm/blob/master/algorithm_basic/data_structure/bracket.py)
-    * [C++](https://github.com/minhye-lee/algorithm/blob/master/algorithm_basic/data_structure/bracket.cpp)
+    * [Python](https://github.com/minhye-lee/AlgorithmStudy/blob/master/algorithm_basic/data_structure/bracket/bracket.py)
+    * [C++](https://github.com/minhye-lee/AlgorithmStudy/blob/master/algorithm_basic/data_structure/bracket/bracket.cpp)
