@@ -13,6 +13,6 @@ Welcome to the algorithm wiki!
 9. [Find The Alphabet](https://github.com/minhye-lee/AlgorithmStudy/wiki/%5BDataStructure%5D-Find-The-Alphabet)
 1. [String Analysis](https://github.com/minhye-lee/AlgorithmStudy/wiki/%5BDataStructure%5D-String-Analysis)
 1. [Word Length](https://github.com/minhye-lee/AlgorithmStudy/wiki/%5BDataStructure%5D-Word-Length)
-1. ROT13
+1. [ROT13](https://github.com/minhye-lee/AlgorithmStudy/blob/master/algorithm_basic/data_structure/ROT13/ROT13.py)
 1. 네 수
 1. 접미사 배열
