@@ -14,5 +14,5 @@ Welcome to the algorithm wiki!
 1. [String Analysis](https://github.com/minhye-lee/AlgorithmStudy/wiki/%5BDataStructure%5D-String-Analysis)
 1. [Word Length](https://github.com/minhye-lee/AlgorithmStudy/wiki/%5BDataStructure%5D-Word-Length)
 1. [ROT13](https://github.com/minhye-lee/AlgorithmStudy/wiki/%5BDataStructure%5D-ROT13)
-1. 네 수
+1. [4 Numbers](https://github.com/minhye-lee/AlgorithmStudy/wiki/%5BDataStructure%5D-4-Numbers)
 1. 접미사 배열
